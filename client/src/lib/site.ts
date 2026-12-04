@@ -8,7 +8,6 @@ export const SITE = {
   email: "info@ronicamerchants.co.ke",
   address: "Kenbanco House, Haile Selassie Avenue, Nairobi, Kenya",
   location: "Nairobi, Kenya",
-  vat: "VAT Registered",
   // Editable placeholders: add verified social profile URLs here. Empty values are hidden.
   social: { linkedin: "", facebook: "", x: "" } as Record<string, string>,
 };
