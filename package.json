@@ -19,6 +19,9 @@
     "preview": "bun run --cwd ./client preview"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "concurrently": "^9.1.2",
+    "drizzle-kit": "0.x",
+    "drizzle-orm": "0.x",
+    "postgres": "^4.2.0"
   }
 }

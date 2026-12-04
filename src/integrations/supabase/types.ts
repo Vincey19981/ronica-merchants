@@ -30,6 +30,7 @@ export type Database = {
           updated_at: string
           warranty_end: string | null
         }
+        ComputedFields: never
         Insert: {
           asset_tag: string
           assigned_to?: string | null
@@ -82,6 +83,7 @@ export type Database = {
           resource_id: string | null
           resource_type: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -120,6 +122,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           doc_type: string
@@ -166,6 +169,7 @@ export type Database = {
           product_id: string
           unit_price_cents: number
         }
+        ComputedFields: never
         Insert: {
           contract_id: string
           created_at?: string
@@ -215,6 +219,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           end_date: string
@@ -264,6 +269,7 @@ export type Database = {
           products_needed: string
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           attachment_path?: string | null
           created_at?: string
@@ -299,6 +305,7 @@ export type Database = {
           qty: number
           unit_price_cents: number
         }
+        ComputedFields: never
         Insert: {
           description: string
           id?: string
@@ -342,6 +349,7 @@ export type Database = {
           total_cents: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           balance_cents?: number
           created_at?: string
@@ -410,6 +418,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assignee_id?: string | null
           category?: string | null
@@ -467,6 +476,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           created_at?: string
@@ -501,6 +511,7 @@ export type Database = {
           unit_price_cents: number
           uom: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -559,6 +570,7 @@ export type Database = {
           total_cents: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           contract_id?: string | null
           created_at?: string
@@ -629,6 +641,7 @@ export type Database = {
           tax_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           billing_address?: Json | null
           contact_email?: string | null
@@ -673,6 +686,7 @@ export type Database = {
           paid_at: string
           reference: string | null
         }
+        ComputedFields: never
         Insert: {
           amount_cents: number
           created_at?: string
@@ -719,6 +733,7 @@ export type Database = {
           uom: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           category: string
@@ -771,6 +786,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -821,6 +837,7 @@ export type Database = {
           quote_request_id: string
           uom: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -862,6 +879,7 @@ export type Database = {
           status: Database["public"]["Enums"]["quote_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attachment_path?: string | null
           company_name: string
@@ -899,6 +917,7 @@ export type Database = {
           status: string
           tracking_number: string | null
         }
+        ComputedFields: never
         Insert: {
           carrier?: string | null
           created_at?: string
@@ -940,6 +959,7 @@ export type Database = {
           tender_id: string
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           doc_type: string
@@ -981,6 +1001,7 @@ export type Database = {
           unit_price_cents: number | null
           uom: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -1028,6 +1049,7 @@ export type Database = {
           tender_id: string
           to_status: Database["public"]["Enums"]["tender_status"]
         }
+        ComputedFields: never
         Insert: {
           changed_by?: string | null
           created_at?: string
@@ -1072,6 +1094,7 @@ export type Database = {
           updated_at: string
           value_cents: number | null
         }
+        ComputedFields: never
         Insert: {
           awarded_at?: string | null
           buyer_name?: string | null
@@ -1121,6 +1144,7 @@ export type Database = {
           internal: boolean
           ticket_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           body: string
@@ -1154,6 +1178,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1177,7 +1202,7 @@ export type Database = {
         Args: { _order_id: string }
         Returns: string
       }
-      current_org_id: { Args: never; Returns: string }
+      current_org_id: { Args: Record<PropertyKey, never>; Returns: string }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
@@ -1195,9 +1220,9 @@ export type Database = {
         }
         Returns: undefined
       }
-      next_invoice_number: { Args: never; Returns: string }
-      next_order_number: { Args: never; Returns: string }
-      next_ticket_number: { Args: never; Returns: string }
+      next_invoice_number: { Args: Record<PropertyKey, never>; Returns: string }
+      next_order_number: { Args: Record<PropertyKey, never>; Returns: string }
+      next_ticket_number: { Args: Record<PropertyKey, never>; Returns: string }
       notify_user: {
         Args: {
           _body?: string
