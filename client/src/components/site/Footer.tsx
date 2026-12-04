@@ -10,7 +10,7 @@ export const Footer = () => (
       <div>
         <Logo light />
         <p className="mt-5 max-w-xs text-sm leading-6 text-primary-foreground/70">{SITE.tagline} Based in Nairobi, Kenya.</p>
-        <p className="mt-4 text-xs text-primary-foreground/50">{SITE.pin} · {SITE.vat}</p>
+        <p className="mt-4 text-xs text-primary-foreground/50">{SITE.vat}</p>
       </div>
       <div>
         <h2 className="eyebrow">Company</h2>
