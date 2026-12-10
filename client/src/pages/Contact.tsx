@@ -3,6 +3,8 @@ import { Layout } from "@/components/site/Layout";
 import { PageIntro } from "@/components/site/PageIntro";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { SITE } from "@/lib/site";
+import { whatsappUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
 import { usePageMeta } from "@/hooks/use-page-meta";
 
 const Contact = () => {
@@ -27,6 +29,14 @@ const Contact = () => {
                 </div>
               </div>
             ))}
+            <div className="rounded-sm border border-border bg-surface p-6">
+              <p className="eyebrow text-muted-foreground">WhatsApp Business</p>
+              <p className="mt-1 font-semibold text-primary">{SITE.phone}</p>
+              <p className="mt-3 text-sm text-muted-foreground">Message us for project enquiries, quotations and customer support.</p>
+              <a href={whatsappUrl("default")} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-sm bg-[#25D366] px-5 text-sm font-semibold text-white transition-opacity hover:opacity-90">
+                <WhatsAppIcon className="h-5 w-5" /> Chat with us on WhatsApp
+              </a>
+            </div>
           </aside>
           <div className="rounded-sm border border-border p-6 sm:p-10 lg:col-span-8">
             <h2 className="text-2xl font-medium text-primary">Send an enquiry</h2>

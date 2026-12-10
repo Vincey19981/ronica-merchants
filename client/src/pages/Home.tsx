@@ -148,7 +148,7 @@ const Home = () => {
         </div>
       </section>
 
-      <EnquiryCTA title="Let's build something that works for your organisation." />
+      <EnquiryCTA title="Let's build something that works for your organisation." whatsapp="general" />
     </Layout>
   );
 };

@@ -1,3 +1,4 @@
+import { EnquiryCTA } from "@/components/site/EnquiryCTA";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
 import { Layout } from "@/components/site/Layout";
@@ -41,6 +42,7 @@ const Solutions = () => {
           </div>
         </section>
       ))}
+      <EnquiryCTA whatsapp="procurement" />
     </Layout>
   );
 };

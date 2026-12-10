@@ -32,7 +32,7 @@ const Industries = () => {
           })}
         </div>
       </section>
-      <EnquiryCTA title="Working in one of these sectors?" />
+      <EnquiryCTA title="Working in one of these sectors?" whatsapp="project" />
     </Layout>
   );
 };

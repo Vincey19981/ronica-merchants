@@ -1,3 +1,4 @@
+import { EnquiryCTA } from "@/components/site/EnquiryCTA";
 import { Link } from "react-router-dom";
 import { ArrowRight, FileText, Handshake, Layers, Network, Truck, Wrench } from "lucide-react";
 import { Layout } from "@/components/site/Layout";
@@ -38,6 +39,7 @@ const Partnerships = () => {
           <Button asChild variant="outline" size="lg"><Link to={`/contact?service=${encodeURIComponent("Procurement & Commercial Supply")}`}>Request a quotation</Link></Button>
         </div>
       </section>
+      <EnquiryCTA whatsapp="project" />
     </Layout>
   );
 };
