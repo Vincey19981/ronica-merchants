@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ronicamerchants.lovable.app/sitemap.xml
+Sitemap: https://ronicamerchants.com/sitemap.xml
