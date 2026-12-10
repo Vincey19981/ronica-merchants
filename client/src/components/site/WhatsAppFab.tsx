@@ -1,7 +1,7 @@
 import { SITE } from "@/lib/site";
 
 const WA_URL = `https://wa.me/254104346034?text=${encodeURIComponent(
-  "Hello Ronica Merchants, I have a tender enquiry.",
+  "Hello Ronica Merchants, I would like to make an enquiry.",
 )}`;
 
 export const WhatsAppFab = () => (
