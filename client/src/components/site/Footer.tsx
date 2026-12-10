@@ -40,7 +40,6 @@ export const Footer = () => (
     <div className="border-t border-primary-foreground/10">
       <div className="container-wide flex flex-col gap-2 py-6 text-xs text-primary-foreground/50 sm:flex-row sm:justify-between">
         <span>© {new Date().getFullYear()} Ronica Merchants Limited. All rights reserved.</span>
-        <Link to="/auth/login" className="hover:text-accent">Client portal</Link>
       </div>
     </div>
   </footer>
